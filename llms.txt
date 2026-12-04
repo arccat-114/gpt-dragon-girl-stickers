@@ -1,0 +1,8 @@
+# GPT 龙娘表情包 (GPT Dragon Girl Stickers)
+
+> 给 GPT 和聊天助手用的白龙娘中文聊天表情。按语用挑图，原比例和 Q 版各自可选。
+
+- [用法和场景例子](GPT-USAGE.md): 区分 OK、收到、同意、搞定、验过了、待确认和卡住了。
+- [可读索引](stickers.json): label、intent、tags、example、avoid、variant、file 及图片校验信息。
+- [图库](index.html): 浏览并下载单张 PNG。
+- [署名与使用条件](ATTRIBUTION.md): 角色原设 ZipZipPipe，保留署名，非商业使用。

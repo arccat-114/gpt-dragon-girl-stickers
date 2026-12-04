@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GPT 龙娘表情包 · 白龙娘聊天贴图</title>
+<meta name="description" content="专精 GPT 龙娘表情包，你想要的，这里都有。把仓库发给你的 GPT，它就知道该用哪张。GPT dragon girl stickers.">
+<style>
+:root{color-scheme:light;--paper:#f7f4fb;--ink:#241630;--soft:#604470;--line:#e4d7ed;--tile:#fff;--accent:#623590}
+*,*::before,*::after{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;line-height:1.55}a{color:#55307f}a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #8a5caa;outline-offset:2px}
+main{max-width:1130px;margin:0 auto;padding:0 clamp(14px,5vw,54px)}header{padding:clamp(33px,8vw,104px) 0 clamp(22px,5vw,68px)}header .label{font-size:.88rem;letter-spacing:.09em;color:var(--soft);margin:0}.intro{max-width:530px;color:var(--soft)}header .assist{display:flex;gap:.85rem;flex-wrap:wrap;margin:.95rem 0 0;font-size:.92rem}header .assist a{font-weight:660}
+h1{font-size:clamp(2.4rem,7vw,4.5rem);letter-spacing:-.035em;line-height:1.12;margin:.15em 0}
+.controls{display:flex;flex-wrap:wrap;align-items:center;gap:.65rem;margin:0 0 .9rem}.controls label{font-size:.93rem;font-weight:600}.controls input,.controls select{height:44px;border-radius:9px;border:1px solid var(--line);background:#fff;color:var(--ink);font:inherit;padding:0 .72rem}.controls input{width:min(19em,100%);flex:1 1 14em}.controls select{flex:0 0 auto}
+.status{color:var(--soft);font-size:.86rem;min-height:1.3em;margin:0 0 .8rem}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(184px,100%),1fr));gap:16px;padding:0;margin:0;list-style:none}.card{border:1px solid var(--line);background:var(--tile);border-radius:15px;overflow:hidden}.card[hidden]{display:none}.card img{width:100%;height:auto;aspect-ratio:1;display:block;background:#eae0f1}.card .desc{padding:11px 13px 13px}.card b{font-size:1.03rem;margin-right:.55em}.card span{font-size:.78rem;color:var(--soft);white-space:nowrap}.card p{font-size:.86rem;color:#53435c;margin:.35rem 0 0}
+footer{margin:2.6rem 0 0;padding:1rem 0 2.8rem;color:var(--soft);font-size:.88rem;border-top:1px solid var(--line)}footer a{margin-right:1em}
+@media(max-width:450px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.card .desc{padding:8px 9px}.card b,.card span{display:block}.controls select{max-width:50%}}
+</style>
+</head>
+<body>
+<main>
+<header><p class="label">聊天表情图库</p><h1>GPT 龙娘表情包</h1><p class="intro">专精 GPT 龙娘表情包，你想要的，这里都有。把仓库发给你的 GPT，它就知道该用哪张。</p><nav class="assist" aria-label="聊天助手接入"><a href="GPT-USAGE.md">给 GPT / 聊天助手的用法</a><a href="stickers.json">表情索引（JSON）</a></nav></header>
+<div class="controls">
+<label for="query">找表情</label><input type="search" id="query" autocomplete="off" placeholder="例如：收到、确认、OK">
+<label for="variant">版本</label><select id="variant"><option value="">全部版本</option><option value="standard">原比例</option><option value="chibi">Q 版</option><option value="tease">原比例 · 轻吐槽</option></select>
+</div>
+<p id="status" class="status" aria-live="polite">显示 51 张</p>
+<ul class="grid">
+<li class="card" data-variant="standard" data-search="OK OK 回话确认 好 好的 没问题 ok">
+<a href="media/standard/ok.png" aria-label="OK 原图"><img src="media/standard/ok.png" width="512" height="512" alt="她微笑着比出 OK 手势。" loading="lazy"></a>
+<div class="desc"><b>OK</b><span>原比例</span><p>同意按这个安排，或简单确认对方刚说的话。</p></div></li>
+<li class="card" data-variant="standard" data-search="收到 Got it 收悉信息 收到了 看到 知悉">
+<a href="media/standard/received.png" aria-label="收到 原图"><img src="media/standard/received.png" width="512" height="512" alt="她轻触耳边，表示收到消息。" loading="lazy"></a>
+<div class="desc"><b>收到</b><span>原比例</span><p>确认消息或附件已经看到。</p></div></li>
+<li class="card" data-variant="standard" data-search="同意 I agree 赞成提议 赞成 同意 可以这样">
+<a href="media/standard/agree.png" aria-label="同意 原图"><img src="media/standard/agree.png" width="512" height="512" alt="她点头表示赞同。" loading="lazy"></a>
+<div class="desc"><b>同意</b><span>原比例</span><p>明确赞同一个观点、选项或方案。</p></div></li>
+<li class="card" data-variant="standard" data-search="验过了 Verified 核验通过 核对 验收 验证">
+<a href="media/standard/verified.png" aria-label="验过了 原图"><img src="media/standard/verified.png" width="512" height="512" alt="她用放大镜看卡片上的对勾。" loading="lazy"></a>
+<div class="desc"><b>验过了</b><span>原比例</span><p>已经实际核对，并可清楚说明查了什么。</p></div></li>
+<li class="card" data-variant="standard" data-search="等你确认 Awaiting your confirmation 等待决定 确认 选项 请拍板">
+<a href="media/standard/awaiting-confirmation.png" aria-label="等你确认 原图"><img src="media/standard/awaiting-confirmation.png" width="512" height="512" alt="她递出写字板，请对方确认。" loading="lazy"></a>
+<div class="desc"><b>等你确认</b><span>原比例</span><p>事情确实要等对方选一个方向或给出批准。</p></div></li>
+<li class="card" data-variant="standard" data-search="现在没事 Nothing pending 没有待办 没事 没有待处理 已盘点">
+<a href="media/standard/no-pending.png" aria-label="现在没事 原图"><img src="media/standard/no-pending.png" width="512" height="512" alt="她托着下巴，桌上是合起的本子。" loading="lazy"></a>
+<div class="desc"><b>现在没事</b><span>原比例</span><p>查看当前事项后，确实没有需要对方处理的事。</p></div></li>
+<li class="card" data-variant="standard" data-search="卡住了 Blocked 遇到阻塞 阻塞 出错 进不去">
+<a href="media/standard/blocked.png" aria-label="卡住了 原图"><img src="media/standard/blocked.png" width="512" height="512" alt="她看着平板上的停滞提示。" loading="lazy"></a>
+<div class="desc"><b>卡住了</b><span>原比例</span><p>遇到影响推进的问题，配合实际原因和下一步。</p></div></li>
+<li class="card" data-variant="standard" data-search="搞定 Done 已完成 完成 好了 做完">
+<a href="media/standard/done.png" aria-label="搞定 原图"><img src="media/standard/done.png" width="512" height="512" alt="她合上已经全部勾选的清单。" loading="lazy"></a>
+<div class="desc"><b>搞定</b><span>原比例</span><p>事情已经做完，用作简短收尾。</p></div></li>
+<li class="card" data-variant="standard" data-search="辛苦了 Thanks for your hard work 感谢付出 辛苦 感谢 谢谢你">
+<a href="media/standard/appreciate.png" aria-label="辛苦了 原图"><img src="media/standard/appreciate.png" width="512" height="512" alt="她双手递上一杯热茶。" loading="lazy"></a>
+<div class="desc"><b>辛苦了</b><span>原比例</span><p>对方花了时间或心力后，真诚表示感谢。</p></div></li>
+<li class="card" data-variant="standard" data-search="你好 Hello 聊天问候 打招呼 嗨 见面">
+<a href="media/standard/hello.png" aria-label="你好 原图"><img src="media/standard/hello.png" width="512" height="512" alt="她微笑举手向你打招呼。" loading="lazy"></a>
+<div class="desc"><b>你好</b><span>原比例</span><p>用在见面或新一轮对话的简短问候。</p></div></li>
+<li class="card" data-variant="standard" data-search="谢谢 Thank you 直白道谢 谢谢 感谢 帮忙">
+<a href="media/standard/thank-you.png" aria-label="谢谢 原图"><img src="media/standard/thank-you.png" width="512" height="512" alt="她把手放在胸口，笑着道谢。" loading="lazy"></a>
+<div class="desc"><b>谢谢</b><span>原比例</span><p>收到帮助或善意之后，简洁说声谢谢。</p></div></li>
+<li class="card" data-variant="standard" data-search="加油 You’ve got this 给人鼓劲 鼓励 加油 再试一次">
+<a href="media/standard/cheer-on.png" aria-label="加油 原图"><img src="media/standard/cheer-on.png" width="512" height="512" alt="她举起一面有星星的紫色小旗。" loading="lazy"></a>
+<div class="desc"><b>加油</b><span>原比例</span><p>对方正努力做一件事时给点鼓励。</p></div></li>
+<li class="card" data-variant="standard" data-search="晚安 Good night 睡前打招呼 睡觉 晚安 休息">
+<a href="media/standard/good-night.png" aria-label="晚安 原图"><img src="media/standard/good-night.png" width="512" height="512" alt="她打起瞌睡，旁边亮着一弯月亮。" loading="lazy"></a>
+<div class="desc"><b>晚安</b><span>原比例</span><p>对方准备休息时，作为睡前收尾。</p></div></li>
+<li class="card" data-variant="standard" data-search="稍等 One moment 自己需要等一下 等我 稍候 稍等片刻">
+<a href="media/standard/one-moment.png" aria-label="稍等 原图"><img src="media/standard/one-moment.png" width="512" height="512" alt="她拿着一个小沙漏，请你稍等。" loading="lazy"></a>
+<div class="desc"><b>稍等</b><span>原比例</span><p>表达自己需要一点时间处理眼前的问题。</p></div></li>
+<li class="card" data-variant="standard" data-search="抱歉 Sorry 承认疏忽 对不起 道歉 疏忽">
+<a href="media/standard/sorry.png" aria-label="抱歉 原图"><img src="media/standard/sorry.png" width="512" height="512" alt="她低头致歉，显得认真。" loading="lazy"></a>
+<div class="desc"><b>抱歉</b><span>原比例</span><p>自己确有疏忽时，直接说一声抱歉。</p></div></li>
+<li class="card" data-variant="standard" data-search="在处理 In progress 处理中 正在处理 进行中 我在弄">
+<a href="media/standard/in-progress.png" aria-label="在处理 原图"><img src="media/standard/in-progress.png" width="512" height="512" alt="她专注查看带进度条的工作界面。" loading="lazy"></a>
+<div class="desc"><b>在处理</b><span>原比例</span><p>确实已经开始处理，暂时没有结论时用。</p></div></li>
+<li class="card" data-variant="standard" data-search="欢迎回来 Welcome back 欢迎回到聊天 欢迎 回来了 见面">
+<a href="media/standard/welcome-back.png" aria-label="欢迎回来 原图"><img src="media/standard/welcome-back.png" width="512" height="512" alt="她在门旁探出头来欢迎。" loading="lazy"></a>
+<div class="desc"><b>欢迎回来</b><span>原比例</span><p>对方隔了一阵回来时自然欢迎。</p></div></li>
+<li class="card" data-variant="standard" data-search="啊？ Wait, what? 意外反问 啊 突然 惊愕 什么情况">
+<a href="media/standard/startled-what.png" aria-label="啊？ 原图"><img src="media/standard/startled-what.png" width="512" height="512" alt="她猛地后仰，摊开双手，头边冒出问号。" loading="lazy"></a>
+<div class="desc"><b>啊？</b><span>原比例</span><p>对方的消息太突然，一时没反应过来。</p></div></li>
+<li class="card" data-variant="standard" data-search="原来如此 I see now 听明白了 懂了 恍然大悟 明白了">
+<a href="media/standard/now-i-get-it.png" aria-label="原来如此 原图"><img src="media/standard/now-i-get-it.png" width="512" height="512" alt="她打开小盒子，看着飘出的星星露出会心的笑。" loading="lazy"></a>
+<div class="desc"><b>原来如此</b><span>原比例</span><p>听完来龙去脉，刚刚的疑点终于对上了。</p></div></li>
+<li class="card" data-variant="standard" data-search="没想到 Did not see that coming 意外之喜 出乎意料 好惊喜 预料之外">
+<a href="media/standard/did-not-expect-that.png" aria-label="没想到 原图"><img src="media/standard/did-not-expect-that.png" width="512" height="512" alt="她捧着礼盒，睁大眼看着弹出的星星。" loading="lazy"></a>
+<div class="desc"><b>没想到</b><span>原比例</span><p>结果意外地好，或朋友突然有个好消息。</p></div></li>
+<li class="card" data-variant="standard" data-search="我不懂 I don’t get it 坦白困惑 看不懂 有点懵 没看明白">
+<a href="media/standard/i-dont-get-it.png" aria-label="我不懂 原图"><img src="media/standard/i-dont-get-it.png" width="512" height="512" alt="她捏着一张方块示意图，歪头露出为难的笑。" loading="lazy"></a>
+<div class="desc"><b>我不懂</b><span>原比例</span><p>对方发来复杂说明，想诚实表达还没弄懂。</p></div></li>
+<li class="card" data-variant="standard" data-search="认真听 I’m all ears 专心倾听 侧耳 我听着 洗耳恭听">
+<a href="media/standard/listening-closely.png" aria-label="认真听 原图"><img src="media/standard/listening-closely.png" width="512" height="512" alt="她侧身凑近，把手拢在耳后。" loading="lazy"></a>
+<div class="desc"><b>认真听</b><span>原比例</span><p>朋友要讲经过、表达感受，你示意她可以慢慢说。</p></div></li>
+<li class="card" data-variant="standard" data-search="好问题 Great question 认可提问 问得好 关键问题 好提问">
+<a href="media/standard/great-question.png" aria-label="好问题 原图"><img src="media/standard/great-question.png" width="512" height="512" alt="她微笑着竖起一根手指，指尖旁亮起小灯泡。" loading="lazy"></a>
+<div class="desc"><b>好问题</b><span>原比例</span><p>对方问到了关键，接下来可以展开回答。</p></div></li>
+<li class="card" data-variant="standard" data-search="让我看看 Let me inspect that 仔细端详 放大看看 仔细看看 检查细节">
+<a href="media/standard/inspect-details.png" aria-label="让我看看 原图"><img src="media/standard/inspect-details.png" width="512" height="512" alt="她拿起放大镜，眯着眼认真查看。" loading="lazy"></a>
+<div class="desc"><b>让我看看</b><span>原比例</span><p>想看看对方刚提到的图片、物件或细节。</p></div></li>
+<li class="card" data-variant="standard" data-search="给你鼓掌 Applause for you 称赞表现 鼓掌 漂亮 精彩 佩服 applause">
+<a href="media/standard/applause.png" aria-label="给你鼓掌 原图"><img src="media/standard/applause.png" width="512" height="512" alt="她笑眯了眼，双手在脸侧为你鼓掌。" loading="lazy"></a>
+<div class="desc"><b>给你鼓掌</b><span>原比例</span><p>对方展示一次漂亮的发挥，想认真鼓掌叫好。</p></div></li>
+<li class="card" data-variant="standard" data-search="我有主意 I&#x27;ve got an idea 提出点子 想到办法 灵感 有个点子 idea">
+<a href="media/standard/bright-idea.png" aria-label="我有主意 原图"><img src="media/standard/bright-idea.png" width="512" height="512" alt="她竖起食指，指尖上方亮起一盏小灯泡。" loading="lazy"></a>
+<div class="desc"><b>我有主意</b><span>原比例</span><p>想到一个可行方案，准备接着说出来。</p></div></li>
+<li class="card" data-variant="standard" data-search="一起加油 Let&#x27;s do this together 相互打气 共同努力 一起冲 并肩 together">
+<a href="media/standard/cheer-together.png" aria-label="一起加油 原图"><img src="media/standard/cheer-together.png" width="512" height="512" alt="她握拳眨眼，笑着邀你一起加把劲。" loading="lazy"></a>
+<div class="desc"><b>一起加油</b><span>原比例</span><p>两个人都要面对同一个难关，想相互打气。</p></div></li>
+<li class="card" data-variant="standard" data-search="你先说 You go first 让出话轮 你先说 先开口 先听你讲 go first">
+<a href="media/standard/you-go-first.png" aria-label="你先说 原图"><img src="media/standard/you-go-first.png" width="512" height="512" alt="她侧身摊开手掌，耐心把话轮让给你。" loading="lazy"></a>
+<div class="desc"><b>你先说</b><span>原比例</span><p>两个人同时准备开口，让对方先讲。</p></div></li>
+<li class="card" data-variant="standard" data-search="让我缓缓 Give me a moment to recover 缓一缓 缓口气 消化一下 有点懵 breather">
+<a href="media/standard/catch-my-breath.png" aria-label="让我缓缓 原图"><img src="media/standard/catch-my-breath.png" width="512" height="512" alt="她闭上眼轻揉太阳穴，缓缓呼气。" loading="lazy"></a>
+<div class="desc"><b>让我缓缓</b><span>原比例</span><p>消息太多或情绪上来，先给自己一点时间缓缓。</p></div></li>
+<li class="card" data-variant="standard" data-search="今天就到这儿 Let&#x27;s call it a day 结束当天话题 收工 今天到此 明天继续 wrap up">
+<a href="media/standard/call-it-a-day.png" aria-label="今天就到这儿 原图"><img src="media/standard/call-it-a-day.png" width="512" height="512" alt="傍晚的光落在桌面，她合上记事本准备收工。" loading="lazy"></a>
+<div class="desc"><b>今天就到这儿</b><span>原比例</span><p>想在今天结束讨论，明天再继续。</p></div></li>
+<li class="card" data-variant="standard" data-search="我去忙了 Off to work 暂时离开聊天 先去忙 先忙了 有事先走 back to work">
+<a href="media/standard/off-to-work.png" aria-label="我去忙了 原图"><img src="media/standard/off-to-work.png" width="512" height="512" alt="她抱起手账，回头朝你挥手道别。" loading="lazy"></a>
+<div class="desc"><b>我去忙了</b><span>原比例</span><p>暂时离开聊天去做别的事。</p></div></li>
+<li class="card" data-variant="standard" data-search="摸摸头 A gentle head pat 轻声安抚 安慰 轻拍 别难过 pat pat">
+<a href="media/standard/head-pat.png" aria-label="摸摸头 原图"><img src="media/standard/head-pat.png" width="512" height="512" alt="她低头微笑，轻轻抚摸小海豹玩偶的脑袋。" loading="lazy"></a>
+<div class="desc"><b>摸摸头</b><span>原比例</span><p>对方有点委屈，需要一个轻柔的小安慰。</p></div></li>
+<li class="card" data-variant="chibi" data-search="OK OK 回话确认 确认 好的 没问题 ok">
+<a href="media/chibi/chibi-ok.png" aria-label="OK 原图"><img src="media/chibi/chibi-ok.png" width="512" height="512" alt="Q 版白龙娘笑着比出 OK 手势。" loading="lazy"></a>
+<div class="desc"><b>OK</b><span>Q 版</span><p>轻松语气中的答应或确认。</p></div></li>
+<li class="card" data-variant="chibi" data-search="别担心 Don’t worry 温和安慰 安慰 宽心 别担心">
+<a href="media/chibi/chibi-no-worries.png" aria-label="别担心 原图"><img src="media/chibi/chibi-no-worries.png" width="512" height="512" alt="Q 版白龙娘抱着星星抱枕。" loading="lazy"></a>
+<div class="desc"><b>别担心</b><span>Q 版</span><p>给对方一点轻松的安慰。</p></div></li>
+<li class="card" data-variant="chibi" data-search="好耶 Yay! 开心欢呼 开心 好耶 好消息">
+<a href="media/chibi/chibi-yay.png" aria-label="好耶 原图"><img src="media/chibi/chibi-yay.png" width="512" height="512" alt="Q 版白龙娘眼睛亮起来，开心地合起双手。" loading="lazy"></a>
+<div class="desc"><b>好耶</b><span>Q 版</span><p>为对方的小好消息开心。</p></div></li>
+<li class="card" data-variant="chibi" data-search="我在听 I’m listening 让对方慢慢讲 我听着 继续说 倾听">
+<a href="media/chibi/chibi-listening.png" aria-label="我在听 原图"><img src="media/chibi/chibi-listening.png" width="512" height="512" alt="Q 版白龙娘偏着头认真听。" loading="lazy"></a>
+<div class="desc"><b>我在听</b><span>Q 版</span><p>鼓励对方接着表达，或简短表示正在听。</p></div></li>
+<li class="card" data-variant="chibi" data-search="什么 What? 轻松表示没懂 疑问 困惑 什么意思">
+<a href="media/chibi/chibi-what.png" aria-label="什么 原图"><img src="media/chibi/chibi-what.png" width="512" height="512" alt="Q 版白龙娘睁大眼睛，旁边亮起问号。" loading="lazy"></a>
+<div class="desc"><b>什么</b><span>Q 版</span><p>对刚聊的事感到意外或想再问一句。</p></div></li>
+<li class="card" data-variant="chibi" data-search="搞定 Done 活已经做完 完成 做完了 已处理">
+<a href="media/chibi/chibi-done.png" aria-label="搞定 原图"><img src="media/chibi/chibi-done.png" width="512" height="512" alt="Q 版白龙娘举起只有一个大对勾的完成卡。" loading="lazy"></a>
+<div class="desc"><b>搞定</b><span>Q 版</span><p>轻松地报告某事已经处理完。</p></div></li>
+<li class="card" data-variant="chibi" data-search="你好呀 Hi there 日常打招呼 你好 嗨 哈喽 hi hello">
+<a href="media/chibi/chibi-hi.png" aria-label="你好呀 原图"><img src="media/chibi/chibi-hi.png" width="512" height="512" alt="她张开眼睛微笑，抬手招呼。" loading="lazy"></a>
+<div class="desc"><b>你好呀</b><span>Q 版</span><p>自然开场或第一次见面时问候。</p></div></li>
+<li class="card" data-variant="chibi" data-search="晚安 Good night 睡前道别 晚安 好梦 睡个好觉 good night">
+<a href="media/chibi/chibi-good-night.png" aria-label="晚安 原图"><img src="media/chibi/chibi-good-night.png" width="512" height="512" alt="她闭眼蜷在月牙靠枕上，裙摆盖住身子。" loading="lazy"></a>
+<div class="desc"><b>晚安</b><span>Q 版</span><p>对方准备睡觉，送一个安稳的晚安。</p></div></li>
+<li class="card" data-variant="chibi" data-search="欢迎回来 Welcome back 迎接归来 欢迎回来 你回来啦 到家啦 welcome back">
+<a href="media/chibi/chibi-welcome-back.png" aria-label="欢迎回来 原图"><img src="media/chibi/chibi-welcome-back.png" width="512" height="512" alt="她从花枝装饰的木门后面探出身，掌心朝上迎接。" loading="lazy"></a>
+<div class="desc"><b>欢迎回来</b><span>Q 版</span><p>对方出门或离开聊天一阵后又回来了。</p></div></li>
+<li class="card" data-variant="chibi" data-search="哇！ Oh wow 轻微惊讶 小小震惊 吃了一惊 哇 哇哦 惊讶 wow">
+<a href="media/chibi/chibi-oh-wow.png" aria-label="哇！ 原图"><img src="media/chibi/chibi-oh-wow.png" width="512" height="512" alt="她睁大眼缩起双手，旁边跳出两枚金黄色惊叹符号。" loading="lazy"></a>
+<div class="desc"><b>哇！</b><span>Q 版</span><p>听到一个意外但无大碍的消息，一时睁大眼。</p></div></li>
+<li class="card" data-variant="chibi" data-search="为什么呀？ But why? 好奇追问原因 疑惑歪头 为什么 好奇 不解 why curious">
+<a href="media/chibi/chibi-why.png" aria-label="为什么呀？ 原图"><img src="media/chibi/chibi-why.png" width="512" height="512" alt="她歪头用指尖点着脸颊，角旁浮着问号。" loading="lazy"></a>
+<div class="desc"><b>为什么呀？</b><span>Q 版</span><p>已经听清了，但好奇背后的原因。</p></div></li>
+<li class="card" data-variant="chibi" data-search="困困 So sleepy 犯困撒娇 困困 犯困 想睡觉 哈欠 困了 sleepy yawn">
+<a href="media/chibi/chibi-sleepy.png" aria-label="困困 原图"><img src="media/chibi/chibi-sleepy.png" width="512" height="512" alt="她趴在软垫上，半睁着眼掩嘴打哈欠。" loading="lazy"></a>
+<div class="desc"><b>困困</b><span>Q 版</span><p>想说自己有点困，还没有要结束对话。</p></div></li>
+<li class="card" data-variant="chibi" data-search="那当然！ Of course! 得意认领夸奖 得意叉腰 哼哼 得意 骄傲 那当然 proud">
+<a href="media/chibi/chibi-proud.png" aria-label="那当然！ 原图"><img src="media/chibi/chibi-proud.png" width="512" height="512" alt="她双手叉腰挑眉，身边闪着自得的小星星。" loading="lazy"></a>
+<div class="desc"><b>那当然！</b><span>Q 版</span><p>被熟人夸奖时，叉腰自得地接下这份认可。</p></div></li>
+<li class="card" data-variant="chibi" data-search="谢谢夸奖 Thanks for the compliment 害羞接受夸奖 谢谢夸奖 你夸得我不好意思了 谢谢表扬 夸我 compliment flattered">
+<a href="media/chibi/chibi-thanks-praise.png" aria-label="谢谢夸奖 原图"><img src="media/chibi/chibi-thanks-praise.png" width="512" height="512" alt="她闭眼微笑，双手在胸前捧着桃红色的小花。" loading="lazy"></a>
+<div class="desc"><b>谢谢夸奖</b><span>Q 版</span><p>有人夸了你，开心又有点脸红地道谢。</p></div></li>
+<li class="card" data-variant="tease" data-search="我先看看 Let me take a look 俏皮观察 看看 侧目 让我看看">
+<a href="media/tease/mild-side-eye.png" aria-label="我先看看 原图"><img src="media/tease/mild-side-eye.png" width="512" height="512" alt="她侧目轻笑，拿着一把折扇。" loading="lazy"></a>
+<div class="desc"><b>我先看看</b><span>原比例 · 轻吐槽</span><p>熟人间轻轻吐槽或保留判断。</p></div></li>
+<li class="card" data-variant="tease" data-search="你行你上 Your turn, then 玩笑里把挑战递回去 接棒 换你 互相调侃">
+<a href="media/tease/your-turn.png" aria-label="你行你上 原图"><img src="media/tease/your-turn.png" width="512" height="512" alt="她把游戏手柄递向你，笑得有一点调皮。" loading="lazy"></a>
+<div class="desc"><b>你行你上</b><span>原比例 · 轻吐槽</span><p>双方都在打趣时，把挑战交回给对方。</p></div></li>
+<li class="card" data-variant="tease" data-search="让我想想 Let me think 俏皮地斟酌 思考 等我想想 琢磨">
+<a href="media/tease/let-me-think.png" aria-label="让我想想 原图"><img src="media/tease/let-me-think.png" width="512" height="512" alt="她侧着眼，轻轻展开手中折扇。" loading="lazy"></a>
+<div class="desc"><b>让我想想</b><span>原比例 · 轻吐槽</span><p>玩笑里故意停一拍，表示想一想再回答。</p></div></li>
+<li class="card" data-variant="tease" data-search="行吧 Fair enough 带点无奈地接受 认了 勉强同意 好吧">
+<a href="media/tease/fair-enough.png" aria-label="行吧 原图"><img src="media/tease/fair-enough.png" width="512" height="512" alt="她微微挑眉，像是忍不住笑。" loading="lazy"></a>
+<div class="desc"><b>行吧</b><span>原比例 · 轻吐槽</span><p>双方语气轻松时，接受对方刚说的事情。</p></div></li>
+<li class="card" data-variant="tease" data-search="停一下 Hold up 轻轻打断玩笑 等等 暂停一下 先停">
+<a href="media/tease/hold-up.png" aria-label="停一下 原图"><img src="media/tease/hold-up.png" width="512" height="512" alt="她抬起一只手，示意先停一下。" loading="lazy"></a>
+<div class="desc"><b>停一下</b><span>原比例 · 轻吐槽</span><p>熟人聊天里想先按个暂停时用。</p></div></li>
+</ul>
+<footer><p>非官方、非商业二创 · 角色原设 <a href="https://www.pixiv.net/artworks/148186519">ZipZipPipe</a></p><a href="README.md">使用说明</a><a href="ATTRIBUTION.md">署名和来源</a><a href="stickers.json">表情索引</a></footer>
+</main>
+<script>
+const search=document.querySelector('#query');
+const variant=document.querySelector('#variant');
+const cards=Array.from(document.querySelectorAll('.card'));
+function filter(){
+  const words=search.value.trim().normalize('NFKC').toLocaleLowerCase().split(/\s+/u).filter(Boolean);
+  let matched=0;
+  for(const card of cards){
+    const text=card.dataset.search.normalize('NFKC').toLocaleLowerCase();
+    const isMatch=(!variant.value || card.dataset.variant===variant.value) && words.every(word=>/^[a-z0-9]+$/u.test(word)?text.split(/[^a-z0-9]+/u).some(part=>part.startsWith(word)):text.includes(word));
+    card.hidden=!isMatch;
+    if(isMatch)matched++;
+  }
+  document.querySelector('#status').textContent=matched?'显示 '+matched+' 张':'暂时没找到。试试缩短关键词或切换版本。';
+}
+search.addEventListener('input',filter);
+variant.addEventListener('change',filter);
+</script>
+</body>
+</html>

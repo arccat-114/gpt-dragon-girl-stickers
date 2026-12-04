@@ -6,3 +6,4 @@
 - [可读索引](stickers.json): label、intent、tags、example、avoid、variant、file 及图片校验信息。
 - [图库](index.html): 浏览并下载单张 PNG。
 - [署名与使用条件](ATTRIBUTION.md): 角色原设 ZipZipPipe，保留署名，非商业使用。
+- [轻吐槽 / Light teasing](TEASING.md): 单独的可选分区；普通回复用日常表情。 Optional; use only in clearly mutual, lighthearted banter.

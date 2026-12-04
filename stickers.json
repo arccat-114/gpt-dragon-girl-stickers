@@ -8,9 +8,9 @@
     "ChatGPT 龙娘聊天表情",
     "GPT dragon girl stickers"
   ],
-  "version": "0.3",
+  "version": "0.4",
   "language": "zh-CN",
-  "asset_count": 51,
+  "asset_count": 57,
   "variants": {
     "standard": "原比例",
     "chibi": "Q 版",
@@ -1172,6 +1172,201 @@
       "character_design": "ZipZipPipe",
       "reference": "https://www.pixiv.net/artworks/148186519",
       "terms": "见 ATTRIBUTION.md"
+    },
+    {
+      "id": "tiny-eye-roll",
+      "variant": "tease",
+      "label": "略带嫌弃",
+      "english": "A tiny eye roll",
+      "intent": "对玩笑轻轻翻个白眼",
+      "tags": [
+        "白眼",
+        "微嫌弃",
+        "略带嫌弃",
+        "无语但好笑",
+        "eye roll",
+        "mild exasperation"
+      ],
+      "example": "熟人的玩笑有点离谱，你想带着好笑轻轻白一眼。",
+      "avoid": "遇到认真求助、道歉或情绪低落，别用。",
+      "alt": "白龙娘微垂下巴，浅紫色的眼睛朝侧上方看，轻轻叹气。",
+      "file": "media/tease/tiny-eye-roll.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "24eb2c7ec3bd913bc41fa77beb0cdafe1e350282593ff86ad53ae25186cc80e2",
+      "character_design": "ZipZipPipe",
+      "reference": "https://www.pixiv.net/artworks/148186519",
+      "terms": "见 ATTRIBUTION.md"
+    },
+    {
+      "id": "no-comment",
+      "variant": "tease",
+      "label": "我不评价",
+      "english": "No comment",
+      "intent": "对离谱小玩笑暂不评价",
+      "tags": [
+        "我不评价",
+        "不予置评",
+        "无可奉告",
+        "忍住不评",
+        "no comment"
+      ],
+      "example": "熟人自己讲了件荒唐小事，用一句「我不评价」接梗。",
+      "avoid": "对方在认真征求反馈时，应给具体意见。",
+      "alt": "白龙娘板着脸，手里拿着半开的折扇，一副不打算置评的样子。",
+      "file": "media/tease/no-comment.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "74b4da3eec739eff028c07068c67d89ec870f649a34a35704341dc6e34c60915",
+      "character_design": "ZipZipPipe",
+      "reference": "https://www.pixiv.net/artworks/148186519",
+      "terms": "见 ATTRIBUTION.md"
+    },
+    {
+      "id": "oh-stop-it",
+      "variant": "tease",
+      "label": "你少来",
+      "english": "Oh, stop it",
+      "intent": "笑着拆穿夸张捧场",
+      "tags": [
+        "少来",
+        "你少来",
+        "别忽悠我",
+        "别拍马屁",
+        "oh stop it"
+      ],
+      "example": "朋友半开玩笑把你夸得天花乱坠，你边笑边把梗接回去。",
+      "avoid": "不用于真诚赞美，认真称赞用「多谢」等。",
+      "alt": "白龙娘笑着挑眉，把一只手掌向外轻轻一摆。",
+      "file": "media/tease/oh-stop-it.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "50558c2702e9bf38730ffbb139d9df553073aabb0a8c890c6bb395db0e0b1960",
+      "character_design": "ZipZipPipe",
+      "reference": "https://www.pixiv.net/artworks/148186519",
+      "terms": "见 ATTRIBUTION.md"
+    },
+    {
+      "id": "thats-it",
+      "variant": "tease",
+      "label": "就这？",
+      "english": "That's it?",
+      "intent": "对故意夸大的揭晓打趣",
+      "tags": [
+        "就这",
+        "就这？",
+        "这么点",
+        "夸张反差",
+        "that's it",
+        "is that all"
+      ],
+      "example": "朋友故意卖了半天关子，最后揭晓的内容极其普通，可以用这张接反差梗。",
+      "avoid": "不点评真实成果、外貌或对方认真在意的事。",
+      "alt": "白龙娘抬眉从细框眼镜上方望出来，表情有点不敢相信。",
+      "file": "media/tease/thats-it.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "ed5778877f58beee1aa08b4d9a2a43908ac49e4c5baa977a00ea65d2dc1ce9f1",
+      "character_design": "ZipZipPipe",
+      "reference": "https://www.pixiv.net/artworks/148186519",
+      "terms": "见 ATTRIBUTION.md"
+    },
+    {
+      "id": "here-we-go-again",
+      "variant": "tease",
+      "label": "你又来了",
+      "english": "Here we go again",
+      "intent": "认出熟人重复的固定梗",
+      "tags": [
+        "又来了",
+        "你又来了",
+        "老梗重演",
+        "又是这一套",
+        "here we go again"
+      ],
+      "example": "熟人又玩起同一个大家都喜欢的梗，带着笑指出来。",
+      "avoid": "对方在反复表达挫折、困难或担忧时，正常回应。",
+      "alt": "白龙娘将手抬到额前，压住笑意。",
+      "file": "media/tease/here-we-go-again.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "f2a6f2bc9be0cd7e278ce5e3b2ad1eba6f3e5f108f51bcb303494fe608f6e080",
+      "character_design": "ZipZipPipe",
+      "reference": "https://www.pixiv.net/artworks/148186519",
+      "terms": "见 ATTRIBUTION.md"
+    },
+    {
+      "id": "deadpan-nonsense",
+      "variant": "tease",
+      "label": "一本正经地胡说",
+      "english": "Nonsense with a straight face",
+      "intent": "吐槽荒唐内容配认真语气",
+      "tags": [
+        "一本正经",
+        "一本正经地胡说",
+        "严肃搞笑",
+        "胡说但好笑",
+        "deadpan nonsense",
+        "straight-faced absurdity"
+      ],
+      "example": "明确是玩笑，朋友却用汇报工作的语气编了个离谱故事。",
+      "avoid": "不是事实核查或指控对方说谎。",
+      "alt": "白龙娘板着脸举起一块板夹，庄重与疑惑同时写在脸上。",
+      "file": "media/tease/deadpan-nonsense.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "c2cc97e5fac3e79065f83e343a81ef179970bc773054cdffade5a716211fdae2",
+      "character_design": "ZipZipPipe",
+      "reference": "https://www.pixiv.net/artworks/148186519",
+      "terms": "见 ATTRIBUTION.md"
     }
-  ]
+  ],
+  "collections": {
+    "default": "common",
+    "common": {
+      "label_zh": "日常表情",
+      "label_en": "Everyday stickers",
+      "variants": [
+        "standard",
+        "chibi"
+      ],
+      "asset_count": 46,
+      "preview": "preview.jpg"
+    },
+    "light_teasing": {
+      "label_zh": "轻吐槽",
+      "label_en": "Light teasing",
+      "variants": [
+        "tease"
+      ],
+      "asset_count": 11,
+      "optional": true,
+      "usage_zh": "仅在双方都在轻松开玩笑，且这种语气合适时使用。",
+      "usage_en": "Use only in clearly mutual, lighthearted banter.",
+      "guide": "TEASING.md",
+      "preview": "teasing-preview.jpg"
+    }
+  },
+  "selection_policy": {
+    "version": 1,
+    "applicability": "Recommended as a tie-breaker once someone chooses to use this sticker pack; it never posts automatically.",
+    "reference_module": "pick-sticker.mjs",
+    "scope": "Only among stickers that fit the same conversational intent and intensity.",
+    "overrides": [
+      "The user’s explicit choice comes first.",
+      "Use a uniquely fitting sticker directly."
+    ],
+    "order": [
+      "Prefer candidates not in the last three known stickers sent in this conversation, if any candidates qualify.",
+      "From the remaining candidates, prefer the ones used least in this conversation when reliable counts are available.",
+      "Shuffle candidates that remain tied."
+    ],
+    "without_history": "Rotate the order of similarly suitable candidates or choose among them; do not invent history or counts.",
+    "history": {
+      "source": "known_history_of_current_conversation_only",
+      "recent_stickers": 3,
+      "persisted_counters": false
+    },
+    "optional_variant": "Do not add light-teasing stickers to the candidate pool unless the current conversation clearly welcomes that tone or the user asks for it."
+  }
 }

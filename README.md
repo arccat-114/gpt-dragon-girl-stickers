@@ -16,10 +16,11 @@
 
 ## 浏览与使用
 
-这里共 51 张：原比例 32 张、Q 版 14 张、原比例 · 轻吐槽 5 张。每张都是可单独保存的 512 × 512 PNG。只收 GPT 龙娘这一位角色。
+日常表情共 46 张（原比例 32 张、Q 版 14 张）。每张都是可单独保存的 512 × 512 PNG。只收 GPT 龙娘这一位角色。
 
 - **找一张图：** 下载仓库，在本地打开 [图库](index.html)，可以按语境和画风筛选，点击图即可打开原图。
-- **看全套：** [完整预览](preview.jpg)。
+- **看日常表情：** [日常表情完整预览](preview.jpg)。
+- **轻吐槽（单独收录）：** [轻吐槽分区](TEASING.md)，共 11 张，适合双方都在开玩笑时用。
 - **给聊天助手：** [使用说明](GPT-USAGE.md)和 [JSON 索引](stickers.json)。索引按聊天场景整理；挑中合适的图就能单独使用。
 
 ## 收藏这个仓库
@@ -51,10 +52,11 @@ Read this repository’s GPT guide and sticker index. Pick one sticker that fits
 ```
 
 - **Browse or save:** download a local copy and open the [offline gallery](index.html). Select a scene or a style, then open and save the individual image.
-- **See the collection:** [full preview](preview.jpg).
+- **See the everyday stickers:** [full everyday preview](preview.jpg).
+- **Optional light teasing:** [browse the separate set](TEASING.md#english), with 11 stickers for clearly mutual, lighthearted banter.
 - **Use with a chat assistant:** start with the [guide](GPT-USAGE.md#english) and the [JSON index](stickers.json).
 
-The pack contains 51 individual 512 × 512 PNGs: 32 standard reactions, 14 chibi reactions and 5 light-teasing reactions in the standard style. Captions are in Chinese. GPT Dragon Girl is the only character.
+The everyday collection contains 46 individual 512 × 512 PNGs: 32 standard reactions and 14 chibi reactions. Captions are in Chinese. GPT Dragon Girl is the only character.
 
 ### Star this repository
 

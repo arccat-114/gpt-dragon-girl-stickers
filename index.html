@@ -21,9 +21,10 @@ footer{margin:2.6rem 0 0;padding:1rem 0 2.8rem;color:var(--soft);font-size:.88re
 <header><p class="label">聊天表情图库</p><h1>GPT 龙娘表情包</h1><p class="intro">专精 GPT 龙娘表情包，你想要的，这里都有。把仓库发给你的 GPT，它就知道该用哪张。</p><nav class="assist" aria-label="聊天助手接入"><a href="GPT-USAGE.md">给 GPT / 聊天助手的用法</a><a href="stickers.json">表情索引（JSON）</a></nav></header>
 <div class="controls">
 <label for="query">找表情</label><input type="search" id="query" autocomplete="off" placeholder="例如：收到、确认、OK">
-<label for="variant">版本</label><select id="variant"><option value="">全部版本</option><option value="standard">原比例</option><option value="chibi">Q 版</option><option value="tease">原比例 · 轻吐槽</option></select>
+<label for="variant">版本</label><select id="variant"><option value="">日常（全部） / Everyday</option><option value="standard">原比例 / Standard</option><option value="chibi">Q 版 / Chibi</option><option value="tease">轻吐槽 / Light teasing</option></select>
 </div>
-<p id="status" class="status" aria-live="polite">显示 51 张</p>
+<noscript><p>当前只显示日常表情。<a href="TEASING.md">另看轻吐槽分区 / Light teasing</a>。</p></noscript>
+<p id="status" class="status" aria-live="polite">显示 46 张</p>
 <ul class="grid">
 <li class="card" data-variant="standard" data-search="OK OK 回话确认 好 好的 没问题 ok">
 <a href="media/standard/ok.png" aria-label="OK 原图"><img src="media/standard/ok.png" width="512" height="512" alt="她微笑着比出 OK 手势。" loading="lazy"></a>
@@ -163,21 +164,39 @@ footer{margin:2.6rem 0 0;padding:1rem 0 2.8rem;color:var(--soft);font-size:.88re
 <li class="card" data-variant="chibi" data-search="谢谢夸奖 Thanks for the compliment 害羞接受夸奖 谢谢夸奖 你夸得我不好意思了 谢谢表扬 夸我 compliment flattered">
 <a href="media/chibi/chibi-thanks-praise.png" aria-label="谢谢夸奖 原图"><img src="media/chibi/chibi-thanks-praise.png" width="512" height="512" alt="她闭眼微笑，双手在胸前捧着桃红色的小花。" loading="lazy"></a>
 <div class="desc"><b>谢谢夸奖</b><span>Q 版</span><p>有人夸了你，开心又有点脸红地道谢。</p></div></li>
-<li class="card" data-variant="tease" data-search="我先看看 Let me take a look 俏皮观察 看看 侧目 让我看看">
+<li class="card" hidden data-variant="tease" data-search="我先看看 Let me take a look 俏皮观察 看看 侧目 让我看看">
 <a href="media/tease/mild-side-eye.png" aria-label="我先看看 原图"><img src="media/tease/mild-side-eye.png" width="512" height="512" alt="她侧目轻笑，拿着一把折扇。" loading="lazy"></a>
 <div class="desc"><b>我先看看</b><span>原比例 · 轻吐槽</span><p>熟人间轻轻吐槽或保留判断。</p></div></li>
-<li class="card" data-variant="tease" data-search="你行你上 Your turn, then 玩笑里把挑战递回去 接棒 换你 互相调侃">
+<li class="card" hidden data-variant="tease" data-search="你行你上 Your turn, then 玩笑里把挑战递回去 接棒 换你 互相调侃">
 <a href="media/tease/your-turn.png" aria-label="你行你上 原图"><img src="media/tease/your-turn.png" width="512" height="512" alt="她把游戏手柄递向你，笑得有一点调皮。" loading="lazy"></a>
 <div class="desc"><b>你行你上</b><span>原比例 · 轻吐槽</span><p>双方都在打趣时，把挑战交回给对方。</p></div></li>
-<li class="card" data-variant="tease" data-search="让我想想 Let me think 俏皮地斟酌 思考 等我想想 琢磨">
+<li class="card" hidden data-variant="tease" data-search="让我想想 Let me think 俏皮地斟酌 思考 等我想想 琢磨">
 <a href="media/tease/let-me-think.png" aria-label="让我想想 原图"><img src="media/tease/let-me-think.png" width="512" height="512" alt="她侧着眼，轻轻展开手中折扇。" loading="lazy"></a>
 <div class="desc"><b>让我想想</b><span>原比例 · 轻吐槽</span><p>玩笑里故意停一拍，表示想一想再回答。</p></div></li>
-<li class="card" data-variant="tease" data-search="行吧 Fair enough 带点无奈地接受 认了 勉强同意 好吧">
+<li class="card" hidden data-variant="tease" data-search="行吧 Fair enough 带点无奈地接受 认了 勉强同意 好吧">
 <a href="media/tease/fair-enough.png" aria-label="行吧 原图"><img src="media/tease/fair-enough.png" width="512" height="512" alt="她微微挑眉，像是忍不住笑。" loading="lazy"></a>
 <div class="desc"><b>行吧</b><span>原比例 · 轻吐槽</span><p>双方语气轻松时，接受对方刚说的事情。</p></div></li>
-<li class="card" data-variant="tease" data-search="停一下 Hold up 轻轻打断玩笑 等等 暂停一下 先停">
+<li class="card" hidden data-variant="tease" data-search="停一下 Hold up 轻轻打断玩笑 等等 暂停一下 先停">
 <a href="media/tease/hold-up.png" aria-label="停一下 原图"><img src="media/tease/hold-up.png" width="512" height="512" alt="她抬起一只手，示意先停一下。" loading="lazy"></a>
 <div class="desc"><b>停一下</b><span>原比例 · 轻吐槽</span><p>熟人聊天里想先按个暂停时用。</p></div></li>
+<li class="card" hidden data-variant="tease" data-search="略带嫌弃 A tiny eye roll 对玩笑轻轻翻个白眼 白眼 微嫌弃 略带嫌弃 无语但好笑 eye roll mild exasperation">
+<a href="media/tease/tiny-eye-roll.png" aria-label="略带嫌弃 原图"><img src="media/tease/tiny-eye-roll.png" width="512" height="512" alt="白龙娘微垂下巴，浅紫色的眼睛朝侧上方看，轻轻叹气。" loading="lazy"></a>
+<div class="desc"><b>略带嫌弃</b><span>原比例 · 轻吐槽</span><p>熟人的玩笑有点离谱，你想带着好笑轻轻白一眼。</p></div></li>
+<li class="card" hidden data-variant="tease" data-search="我不评价 No comment 对离谱小玩笑暂不评价 我不评价 不予置评 无可奉告 忍住不评 no comment">
+<a href="media/tease/no-comment.png" aria-label="我不评价 原图"><img src="media/tease/no-comment.png" width="512" height="512" alt="白龙娘板着脸，手里拿着半开的折扇，一副不打算置评的样子。" loading="lazy"></a>
+<div class="desc"><b>我不评价</b><span>原比例 · 轻吐槽</span><p>熟人自己讲了件荒唐小事，用一句「我不评价」接梗。</p></div></li>
+<li class="card" hidden data-variant="tease" data-search="你少来 Oh, stop it 笑着拆穿夸张捧场 少来 你少来 别忽悠我 别拍马屁 oh stop it">
+<a href="media/tease/oh-stop-it.png" aria-label="你少来 原图"><img src="media/tease/oh-stop-it.png" width="512" height="512" alt="白龙娘笑着挑眉，把一只手掌向外轻轻一摆。" loading="lazy"></a>
+<div class="desc"><b>你少来</b><span>原比例 · 轻吐槽</span><p>朋友半开玩笑把你夸得天花乱坠，你边笑边把梗接回去。</p></div></li>
+<li class="card" hidden data-variant="tease" data-search="就这？ That&#x27;s it? 对故意夸大的揭晓打趣 就这 就这？ 这么点 夸张反差 that&#x27;s it is that all">
+<a href="media/tease/thats-it.png" aria-label="就这？ 原图"><img src="media/tease/thats-it.png" width="512" height="512" alt="白龙娘抬眉从细框眼镜上方望出来，表情有点不敢相信。" loading="lazy"></a>
+<div class="desc"><b>就这？</b><span>原比例 · 轻吐槽</span><p>朋友故意卖了半天关子，最后揭晓的内容极其普通，可以用这张接反差梗。</p></div></li>
+<li class="card" hidden data-variant="tease" data-search="你又来了 Here we go again 认出熟人重复的固定梗 又来了 你又来了 老梗重演 又是这一套 here we go again">
+<a href="media/tease/here-we-go-again.png" aria-label="你又来了 原图"><img src="media/tease/here-we-go-again.png" width="512" height="512" alt="白龙娘将手抬到额前，压住笑意。" loading="lazy"></a>
+<div class="desc"><b>你又来了</b><span>原比例 · 轻吐槽</span><p>熟人又玩起同一个大家都喜欢的梗，带着笑指出来。</p></div></li>
+<li class="card" hidden data-variant="tease" data-search="一本正经地胡说 Nonsense with a straight face 吐槽荒唐内容配认真语气 一本正经 一本正经地胡说 严肃搞笑 胡说但好笑 deadpan nonsense straight-faced absurdity">
+<a href="media/tease/deadpan-nonsense.png" aria-label="一本正经地胡说 原图"><img src="media/tease/deadpan-nonsense.png" width="512" height="512" alt="白龙娘板着脸举起一块板夹，庄重与疑惑同时写在脸上。" loading="lazy"></a>
+<div class="desc"><b>一本正经地胡说</b><span>原比例 · 轻吐槽</span><p>明确是玩笑，朋友却用汇报工作的语气编了个离谱故事。</p></div></li>
 </ul>
 <footer><p>非官方、非商业二创 · 角色原设 <a href="https://www.pixiv.net/artworks/148186519">ZipZipPipe</a></p><a href="README.md">使用说明</a><a href="ATTRIBUTION.md">署名和来源</a><a href="stickers.json">表情索引</a></footer>
 </main>
@@ -190,7 +209,7 @@ function filter(){
   let matched=0;
   for(const card of cards){
     const text=card.dataset.search.normalize('NFKC').toLocaleLowerCase();
-    const isMatch=(!variant.value || card.dataset.variant===variant.value) && words.every(word=>/^[a-z0-9]+$/u.test(word)?text.split(/[^a-z0-9]+/u).some(part=>part.startsWith(word)):text.includes(word));
+    const isMatch=(variant.value ? card.dataset.variant===variant.value : card.dataset.variant!=='tease') && words.every(word=>/^[a-z0-9]+$/u.test(word)?text.split(/[^a-z0-9]+/u).some(part=>part.startsWith(word)):text.includes(word));
     card.hidden=!isMatch;
     if(isMatch)matched++;
   }
@@ -198,6 +217,9 @@ function filter(){
 }
 search.addEventListener('input',filter);
 variant.addEventListener('change',filter);
+const requested=new URLSearchParams(location.search).get('style');
+if(['standard','chibi','tease'].includes(requested)) variant.value=requested;
+filter();
 </script>
 </body>
 </html>

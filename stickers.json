@@ -8,9 +8,9 @@
     "ChatGPT 龙娘聊天表情",
     "GPT dragon girl stickers"
   ],
-  "version": "0.4",
+  "version": "0.4.1",
   "language": "zh-CN",
-  "asset_count": 57,
+  "asset_count": 59,
   "variants": {
     "standard": "原比例",
     "chibi": "Q 版",
@@ -735,6 +735,62 @@
       "terms": "见 ATTRIBUTION.md"
     },
     {
+      "id": "dark-startled",
+      "variant": "standard",
+      "style": "dark-f",
+      "label": "啊？",
+      "english": "Huh?",
+      "intent": "突然惊讶",
+      "tags": [
+        "暗黑",
+        "dark f",
+        "诶",
+        "没想到",
+        "惊讶",
+        "surprise",
+        "startled",
+        "huh"
+      ],
+      "example": "听到意料之外的消息，一时愣住。",
+      "avoid": "需要对方重新解释时，更适合直接提问。",
+      "alt": "她睁大眼、微微张口，背后闪过两道亮光。",
+      "file": "media/standard/dark-startled.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "9fb771ce6786576e1e72fcb736d40673c54bcde54eda905f1fc50c322d9a5335",
+      "character_design": "ZipZipPipe",
+      "reference": "https://www.pixiv.net/artworks/148186519",
+      "terms": "见 ATTRIBUTION.md"
+    },
+    {
+      "id": "dark-signing-off",
+      "variant": "standard",
+      "style": "dark-f",
+      "label": "收工，先撤",
+      "english": "Signing off",
+      "intent": "收工告别",
+      "tags": [
+        "暗黑",
+        "dark f",
+        "下班",
+        "回见",
+        "先撤",
+        "farewell",
+        "goodbye",
+        "signing off"
+      ],
+      "example": "今天先到这里，挥手和对方告别。",
+      "avoid": "只表示离开，不替工作报完成或报验收。",
+      "alt": "她抱着黑色文件夹在门口回头挥手。",
+      "file": "media/standard/dark-signing-off.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "3e307fec1d387938278b1049b5c281dc01bd5eea8a5ee298a02c998bb6d9528f",
+      "character_design": "ZipZipPipe",
+      "reference": "https://www.pixiv.net/artworks/148186519",
+      "terms": "见 ATTRIBUTION.md"
+    },
+    {
       "id": "chibi-ok",
       "variant": "chibi",
       "label": "OK",
@@ -1330,8 +1386,9 @@
         "standard",
         "chibi"
       ],
-      "asset_count": 46,
-      "preview": "preview.jpg"
+      "asset_count": 48,
+      "preview": "preview.jpg",
+      "preview_note": "46 original reactions in preview.jpg; two Dark F previews in README.md#dark-edition."
     },
     "light_teasing": {
       "label_zh": "轻吐槽",

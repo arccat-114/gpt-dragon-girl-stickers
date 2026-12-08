@@ -16,12 +16,22 @@
 
 ## 浏览与使用
 
-日常表情共 46 张（原比例 32 张、Q 版 14 张）。每张都是可单独保存的 512 × 512 PNG。只收 GPT 龙娘这一位角色。
+日常表情共 48 张（原比例 34 张、Q 版 14 张）。每张都是可单独保存的 512 × 512 PNG。只收 GPT 龙娘这一位角色。
 
 - **找一张图：** 下载仓库，在本地打开 [图库](index.html)，可以按语境和画风筛选，点击图即可打开原图。
-- **看日常表情：** [日常表情完整预览](preview.jpg)。
+- **看日常表情：** [原有 46 张预览](preview.jpg) · [新增两张暗黑造型](#dark-edition)。
 - **轻吐槽（单独收录）：** [轻吐槽分区](TEASING.md)，共 11 张，适合双方都在开玩笑时用。
 - **给聊天助手：** [使用说明](GPT-USAGE.md)和 [JSON 索引](stickers.json)。索引按聊天场景整理；挑中合适的图就能单独使用。
+
+<a id="dark-edition"></a>
+
+### 暗黑造型 / Dark edition
+
+同一位白龙娘，标准版比例；点图可保存。 / Two caption-free reactions in an alternate dark outfit. Click to save.
+
+| 啊？ / Huh? | 收工，先撤 / Signing off |
+| --- | --- |
+| <a href="media/standard/dark-startled.png"><img src="media/standard/dark-startled.png" width="160" alt="Huh?"></a> | <a href="media/standard/dark-signing-off.png"><img src="media/standard/dark-signing-off.png" width="160" alt="Signing off"></a> |
 
 ## 收藏这个仓库
 
@@ -52,11 +62,11 @@ Read this repository’s GPT guide and sticker index. Pick one sticker that fits
 ```
 
 - **Browse or save:** download a local copy and open the [offline gallery](index.html). Select a scene or a style, then open and save the individual image.
-- **See the everyday stickers:** [full everyday preview](preview.jpg).
+- **See the everyday stickers:** [the original 46](preview.jpg) and [two Dark edition stickers](#dark-edition).
 - **Optional light teasing:** [browse the separate set](TEASING.md#english), with 11 stickers for clearly mutual, lighthearted banter.
 - **Use with a chat assistant:** start with the [guide](GPT-USAGE.md#english) and the [JSON index](stickers.json).
 
-The everyday collection contains 46 individual 512 × 512 PNGs: 32 standard reactions and 14 chibi reactions. Captions are in Chinese. GPT Dragon Girl is the only character.
+The everyday collection contains 48 individual 512 × 512 PNGs: 34 standard reactions and 14 chibi reactions. Embedded captions, where present, are in Chinese. GPT Dragon Girl is the only character.
 
 ### Star this repository
 

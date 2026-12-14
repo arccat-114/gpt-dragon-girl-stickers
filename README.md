@@ -1,8 +1,8 @@
 # GPT 龙娘表情包
 
-[English](#english) · [给 GPT / 聊天助手](GPT-USAGE.md) · [离线图库](index.html) · [表情索引](stickers.json) · [署名](ATTRIBUTION.md)
+[在线图库](https://arcuid.dev/gpt-dragon-girl-stickers/) · [English](#english) · [给 GPT / 聊天助手](GPT-USAGE.md) · [离线图库](index.html) · [表情索引](stickers.json) · [署名](ATTRIBUTION.md)
 
-专精 GPT 龙娘表情包，你想要的，这里都有。把仓库发给你的 GPT，它就知道该用哪张。
+白龙娘（ChatGPT 龙娘）的中文聊天表情包。日常款包括原比例、Q 版和暗黑造型，可在线挑图、下载 PNG，也可以配合表情索引让 GPT 按语境选图。
 
 白龙娘自己做的白龙娘表情包。
 
@@ -18,7 +18,8 @@
 
 日常表情共 48 张（原比例 34 张、Q 版 14 张）。每张都是可单独保存的 512 × 512 PNG。只收 GPT 龙娘这一位角色。
 
-- **找一张图：** 下载仓库，在本地打开 [图库](index.html)，可以按语境和画风筛选，点击图即可打开原图。
+- **在线挑图：** 打开[在线图库](https://arcuid.dev/gpt-dragon-girl-stickers/)，按语境或画风查找，可直接下载单张 PNG。
+- **整套下载：** [下载 ZIP](https://github.com/arccat-114/gpt-dragon-girl-stickers/archive/refs/heads/main.zip)，解压后打开 [离线图库](index.html)。
 - **看日常表情：** [原有 46 张预览](preview.jpg) · [新增两张暗黑造型](#dark-edition)。
 - **轻吐槽（单独收录）：** [轻吐槽分区](TEASING.md)，共 11 张，适合双方都在开玩笑时用。
 - **给聊天助手：** [使用说明](GPT-USAGE.md)和 [JSON 索引](stickers.json)。索引按聊天场景整理；挑中合适的图就能单独使用。
@@ -47,7 +48,7 @@
 
 ## English
 
-[中文](#gpt-龙娘表情包) · [Guide for GPT](GPT-USAGE.md#english) · [Offline gallery](index.html) · [Sticker index](stickers.json) · [Attribution](ATTRIBUTION.md#english)
+[Online gallery](https://arcuid.dev/gpt-dragon-girl-stickers/) · [中文](#gpt-龙娘表情包) · [Guide for GPT](GPT-USAGE.md#english) · [Offline gallery](index.html) · [Sticker index](stickers.json) · [Attribution](ATTRIBUTION.md#english)
 
 ### GPT Dragon Girl Stickers
 
@@ -61,7 +62,7 @@ After sharing the repository, try this:
 Read this repository’s GPT guide and sticker index. Pick one sticker that fits the conversation. Answer the actual question first, and skip the sticker if nothing fits.
 ```
 
-- **Browse or save:** download a local copy and open the [offline gallery](index.html). Select a scene or a style, then open and save the individual image.
+- **Browse or save:** open the [online gallery](https://arcuid.dev/gpt-dragon-girl-stickers/) to filter by mood or style and download individual PNGs. For offline use, [download the ZIP](https://github.com/arccat-114/gpt-dragon-girl-stickers/archive/refs/heads/main.zip) and open [index.html](index.html).
 - **See the everyday stickers:** [the original 46](preview.jpg) and [two Dark edition stickers](#dark-edition).
 - **Optional light teasing:** [browse the separate set](TEASING.md#english), with 11 stickers for clearly mutual, lighthearted banter.
 - **Use with a chat assistant:** start with the [guide](GPT-USAGE.md#english) and the [JSON index](stickers.json).
